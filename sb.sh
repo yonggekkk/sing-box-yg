@@ -1194,7 +1194,7 @@ an_link="anytls://$uuid@$sb_an_ip:$an_port?&sni=$an_name&allowInsecure=$ins_an&i
 echo "$an_link" > /etc/s-box/an.txt
 red "🚀【 Anytls】节点信息如下：" && sleep 2
 echo
-echo "分享链接【v2rayn、小火箭shadowrocket】"
+echo "分享链接【v2rayn、Throne、小火箭shadowrocket】"
 echo -e "${yellow}$an_link${plain}"
 echo
 echo "二维码【v2rayn、Throne、小火箭shadowrocket】"
